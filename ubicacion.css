@@ -386,3 +386,8 @@ nav a:hover{
     transform: scale(1.1);
     box-shadow: 0 5px 20px rgba(138, 43, 226, 0.6);
 }
+
+/* menú ampliado */
+nav ul{ gap: 16px !important; }
+nav a{ font-size: 14px; }
+header.navbar{ padding-left: 30px !important; padding-right: 30px !important; }
